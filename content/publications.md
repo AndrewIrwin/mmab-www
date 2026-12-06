@@ -11,15 +11,21 @@ Publication and citation data:
  ORCID ([Irwin](http://orcid.org/0000-0001-7784-2319), [Finkel](http://orcid.org/0000-0003-4212-3917)),
  Scopus ([Irwin](https://www.scopus.com/authid/detail.uri?authorId=7007182936), [Finkel](https://www.scopus.com/authid/detail.uri?authorId=6602961240)).
 
+# 2027
+
+* ZV Finkel, AJ Irwin, M Amirian, S Sharoni, MJ Follows. A macromolecular evaluation of the growth rate hypothesis in the ocean. _Proceedings B_, in press. [10.10.1098/rspb.2026.2080](https://dx.doi.org/10.1098/rspb.2026.2080)
+* YY Hu, AJ Irwin, ZV Finkel. Quantification of Phytoplankton Polyphosphate by Precipitation-High-Temperature Dry Combustion. _Limnol. Ocean. Methods_, in press. [10.1002/lom3.70116](https://doi.org/10.1002/lom3.70116)
+
 # 2026
 
 * S Sharoni, K Inomura, S Dutkiewicz, O Jahn, ZV Finkel, AJ Irwin, MM Amirian, E Monier, MJ Follows. [Biochemical remodeling of phytoplankton cell composition](../pubs/sharoni-2026-ncc.pdf). _Nat. Clim. Ch._, **16**: 494-500. [10.1038/s41558-026-02598-w](https://doi.org/10.1038/s41558-026-02598-w), [Supplement](../pubs/sharoni-2026-ncc-supplement.pdf),  [News & Views](https://doi.org/10.1038/s41558-026-02590-4), [MIT News](https://news.mit.edu/2026/climate-change-may-produce-fast-food-phytoplankton-0331), [preprint](https://doi.org/10.21203/rs.3.rs-6782543/v1)
 * YY Hu, AJ Irwin, ZV Finkel. [Chemical stabilization of GF/F filters for measuring particulate phosphorus using the extra high-temperature dry combustion method](../pubs/hu-2026-lom.pdf). _Limnol. Ocean. Methods_, **24**: e70030. [10.1002/lom3.70030](https://dx.doi.org/10.1002/lom3.70030)
 * P Fahimi, MM Amirian, AJ Irwin, ZV Finkel. [Carbon-to-ATP Ratios Across the Kingdoms of Life](../pubs/fahimi-2026-iscience-atp.pdf). _iScience_ **29**: 116849. [10.1016/j.isci.2026.116849](https://doi.org/10.1016/j.isci.2026.116849)
 * S Tuo, YY Hu, AJ Irwin, MJ Follows, ZV Finkel. [Phosphate modulates elemental and macromolecular composition of unicellular nitrogen-fixing cyanobacteria](../pubs/tuo-2026-lo.pdf). _Limnol. Ocean._ **71**: e70475. [10.1002/lno.70475](https://dx.doi.org/10.1002/lno.70475)
-* P Fahimi, AJ Irwin, M Lynch. Costs and benefits of phytoplankton motility. _Physics of Life Reviews_, in press. [10.1016/j.plrev.2026.08.004](https://doi.org/10.1016/j.plrev.2026.08.004)
-* ZV Finkel, AJ Irwin, M Amirian, S Sharoni, MJ Follows. A macromolecular evaluation of the growth rate hypothesis in the ocean. _Proceedings B_, in press. [10.10.1098/rspb.2026.2080](https://dx.doi.org/10.1098/rspb.2026.2080)
+* P Fahimi, AJ Irwin, M Lynch. [Costs and benefits of phytoplankton motility](../pubs/fahimi-2026-plr.pdf). _Physics of Life Reviews_ **59**: 48-75. [10.1016/j.plrev.2026.08.004](https://doi.org/10.1016/j.plrev.2026.08.004)
 * MM Amirian, E Devred, S Clay, ZV Finkel, AJ Irwin. A Compilation of Marine Photosynthesis–Irradiance Data from <sup>14</sup>C Incubation Experiments. _Earth Sys. Sci. Data Discuss._ [10.5194/essd-2026-651](https://doi.org/10.5194/essd-2026-651)
+* N McGinty, AJ Irwin, CL Johnson.  [Environmental forcing reshapes copepod functional diversity in the Northwest Atlantic](../pubs/mcginty-2026-jpr.pdf). _J Plank Res_ **48**: fbag065. [10.1093/plankt/fbag065](https://doi.org/10.1093/plankt/fbag065)
+* K Kam, E Devred, S Clay, M Amirian, AJ Irwin, D Atamanchuk, U Send, D Wallace. [Resolving satellite and in situ mismatches in Net Primary Production using high-frequency in situ bio-optical observations in the subpolar Northwest Atlantic](../pubs/kam-2026-rem-sens.pdf). _Remote Sensing_ **18**: 3681. [10.3390/rs18213681](https://doi.org/10.3390/rs18213681)
 
 
 # 2025
