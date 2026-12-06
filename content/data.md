@@ -43,6 +43,10 @@
 
 * Preparation of oxalate reagent (YY Hu, ZV Finkel, 2021) [10.17504/protocols.io.dm6gpr6yjvzp/v2](https://dx.doi.org/10.17504/protocols.io.dm6gpr6yjvzp/v2)
  
+## Software
+
+* piCurve R package for estimating photosynthesis-irradiance parameters from incubation data. [Documentation](https://doi.org/10.48550/arXiv.2508.14321) and [Code](https://github.com/Mohammad-Amirian/piCurve)
+
 
 ## Datasets
 
