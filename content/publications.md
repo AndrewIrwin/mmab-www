@@ -178,7 +178,6 @@ _Global Change Biology_ **27**: 1431-1442. [10.1111/gcb.15499](https://doi.org/1
 
 # 2008
   * AJ Irwin and ZV Finkel.  [Mining a sea of data: determining controls of ocean chlorophyll](../pubs/irwin-2008-plos1-0003836.pdf). _PLOS One_ **3**(11): e3836 [10.1371/journal.pone.0003836](https://doi.org/10.1371/journal.pone.0003836) 
-    * [Faculty of 1000 Biology](http://www.f1000biology.com/article/id/1158922)
   * MJ Oliver and AJ Irwin.  [Objective global ocean biogeographic provinces](../pubs/oliver-2008gl034238.pdf).  _Geophysical Research Letters_, **35**: L15601.  [10.1029/2008GL034238](https://doi.org/10.1029/2008GL034238)   
     * [Supplementary information](../pubs/oliver-grl2008-supplementary.zip)
   * C Six, ZV Finkel, F Rodriguez, D Marie, F Partensky, DA Campbell.  [Contrasting photoacclimation costs in ecotypes of the marine eukaryotic picoplankter Ostreococcus](../pubs/six-2008-lo-ostreococcus-0255.pdf).  _Limnology & Oceanography_ **53**(1): 255 [10.4319/lo.2008.53.1.0255](https://doi.org/10.4319/lo.2008.53.1.0255)
@@ -194,12 +193,12 @@ _Global Change Biology_ **27**: 1431-1442. [10.1111/gcb.15499](https://doi.org/1
 
   * ZV Finkel, A Quigg, JA Raven, JR Reinfelder, OE Schofield & PG Falkowski.  [Irradiance and the elemental stoichiometry of marine phytoplankton](../pubs/finkel-2006-lo-irradiance-metal-51-2690.pdf).  _Limnology & Oceanography._ **51**: 2690-2701.  [10.4319/lo.2006.51.6.2690](https://doi.org/10.4319/lo.2006.51.6.2690)
   * AJ Irwin, ZV Finkel, O Schofield & PG Falkowski.  [Scaling-up from nutrient physiology to the size-structure of phytoplankton communities](../pubs/irwin-2006-jpr-scaling-up-28-459.pdf). _J. Plank. Res._ **28**:459-471.  [10.1093/plankt/fbi148](https://doi.org/10.1093/plankt/fbi148) 
-    * [Faculty of 1000 Biology](http://www.f1000biology.com/article/id/1032083)
+
 
 # 2005
 
   * JA Raven, ZV Finkel, AJ Irwin.  [Picophytoplankton: Bottom-up and top-down controls on ecology and evolution](../pubs/raven-2005-vie-milieu.pdf) _Vie et Milleu_ **55**(3/4): 209-215. 
-    * [Faculty of 1000 Biology](http://www.f1000biology.com/article/id/1015747) 
+
   * T Shi, TS Bibby, L Jiang, AJ Irwin and PG Falkowski.  [Protein Interactions Limit the Rate of Evolution of Photosynthetic Genes in Cyanobacteria](../pubs/shi-2005-mbe.pdf). _Mol. Biol. Evol._ **22**(11): 2179-2189.  [10.1093/molbev/msi216](https://doi.org/10.1093/molbev/msi216)
   * ZV Finkel, M Katz, J Wright, O Schofield & PG Falkowski.  [Climatically driven macroevolutionary patterns in the size of marine diatoms over the Cenozoic](../pubs/finkel-2005-pnas-diatom-size.pdf). _Proc. Nat. Acad. Sci. USA_ **102**: 8927-8932.  [10.1073/pnas.0409907102](https://doi.org/10.1073/pnas.0409907102)
   * P Frost, MA Evans-White, ZV Finkel, TC Jensen, V Matzek.  [Are you what you eat? Physiological constraints on organismal stoichiometry in an elementally imbalanced world](../pubs/frost-2005-oikos.pdf). _Oikos_ **109**: 18-28.  [10.1111/j.0030-1299.2005.14049.x](https://doi.org/10.1111/j.0030-1299.2005.14049.x)
@@ -226,7 +225,7 @@ _Global Change Biology_ **27**: 1431-1442. [10.1111/gcb.15499](https://doi.org/1
   * ZV Finkel and AJ Irwin (2001) [Light absorption by phytoplankton and the filter amplification correction: cell size and species effects](../pubs/jembe-259-51-filter-amplification.pdf). _J. Exp. Mar. Biol. Ecol._ **259**(1): 51-61.  [10.1016/S0022-0981(01)00225-8](https://doi.org/10.1016/S0022-0981(01)00225-8)
   * AJ Irwin and PD Taylor (2001) [Evolution of altruism in a stepping-stone population with overlapping generations](../pubs/steppingstone-alt-tpb-1533.pdf). _Theo. Pop. Biol._ **60**: 315-325.  [10.1006/tpbi.2001.1533](https://doi.org/10.1006/tpbi.2001.1533)
   * ZV Finkel and AJ Irwin (2000) [Modeling size-dependent photosynthesis: light absorption and the allometric rule](../pubs/jtb-allometry-2020a.pdf). _J. theor. Biol._ **204**: 361-369.  [10.1006/jtbi.2000.2020](https://doi.org/10.1006/jtbi.2000.2020)  
-    * Mini-review by [Raven & Kubler](http://www3.interscience.wiley.com/journal/118910789/abstract).
+    * Mini-review by [Raven & Kübler](https://doi.org/10.1046/j.1529-8817.2002.01125.x).
   * AJ Irwin and PD Taylor (2000) [Evolution of dispersal in a stepping-stone population with overlapping generations](../pubs/tpb-dispersal-1490a.pdf). _Theo. Pop. Biol._ **58**: 321-328.  [10.1006/tpbi.2000.1490](https://doi.org/10.1006/tpbi.2000.1490)
   * AJ Irwin and PD Taylor (2000) [Heterozygous advantage and the evolution of female choice](../pubs/eer-1155.pdf). _Evolutionary Ecology Research_ **2**(1): 119-128.
   * PD Taylor and AJ Irwin (2000) [Overlapping generations can promote altruistic behavior](../pubs/taylor-2000-evolution-54.pdf). _Evolution_ **54**(4): 1135-1141.  [10.1111/j.0014-3820.2000.tb00549.x](https://doi.org/10.1111/j.0014-3820.2000.tb00549.x)
