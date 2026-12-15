@@ -13,7 +13,7 @@ Publication and citation data:
 
 # 2027
 
-* ZV Finkel, AJ Irwin, M Amirian, S Sharoni, MJ Follows. A macromolecular evaluation of the growth rate hypothesis in the ocean. _Proceedings B_, in press. [10.10.1098/rspb.2026.2080](https://dx.doi.org/10.1098/rspb.2026.2080)
+* ZV Finkel, AJ Irwin, M Amirian, S Sharoni, MJ Follows. A macromolecular evaluation of the growth rate hypothesis in the ocean. _Proceedings B_, in press. [10.1098/rspb.2026.2080](https://dx.doi.org/10.1098/rspb.2026.2080)
 * YY Hu, AJ Irwin, ZV Finkel. Quantification of Phytoplankton Polyphosphate by Precipitation-High-Temperature Dry Combustion. _Limnol. Ocean. Methods_, in press. [10.1002/lom3.70116](https://doi.org/10.1002/lom3.70116)
 
 # 2026
