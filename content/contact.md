@@ -14,7 +14,7 @@ Menulabel: Contact
 >  Andrew J. Irwin  
 >  Dept. of Mathematics and Statistics  
 >  Dalhousie University   
->  Halifax, NB, B3H 4R2  
+>  Halifax, NS, B3H 4R2  
 >  Canada  
 >  a.irwin at dal dot ca  
 >  +1 (506) 364-5747  

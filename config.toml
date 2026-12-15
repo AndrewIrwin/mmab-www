@@ -1,22 +1,12 @@
-baseurl = "/"
-# baseURL = "https://AndrewIrwin.github.io/mmab-www/"
+baseURL = "/"
 publishDir = "docs"
-# realtiveURLs = true
-# canonifyURLs = true
 
-# title = "Marine Macroecology and Biogeochemistry Lab"
 title = "Marine Microbial Macroecology Lab"
 author = "Andrew Irwin"
-# googleAnalytics = ""
 defaultContentLanguage = "en"
-language = "en-US"
+languageCode = "en-US"
 pagination.pagerSize = 5 # Number of posts per page
 theme = "PaperMod"
-# theme = "hugo-theme-cleanwhite-master"
-# theme = "gohugo-theme-ananke-main"
-
-[blackfriday]
-   fractions = false
 
 [menu]
   [[menu.main]]
@@ -45,84 +35,30 @@ theme = "PaperMod"
     url = "/contact"
     weight = 4
 
+# Render the HTML used in content (<sup>, floated photos on people pages).
+[markup.goldmark.renderer]
+    unsafe = true
+
 [outputs]
     home = ["HTML", "RSS"]
     page = ["HTML", "RSS"]
 
 [params]
     description = "The Marine Microbial Macroecology Lab is led by Zoe Finkel and Andrew Irwin at Dalhousie University."
-    # favicon = "favicon.ico" # Relative URL
-    favicon = "images/seawifs-white-128.png"
-    logo = "" # Absolute URL
     hideFooter = true
-    hideDate = true
-    hideDateInList = true
-    hideDateInSingle = true
-    homeInfoMode = false
 
+# PaperMod picks up every file in assets/css/extended/ on its own.
 [params.assets]
- css = ["css/extended/link-style.css", "css/extended/profile-tight.css"]
+    favicon = "/images/seawifs-white-128.png"
 
-[params.hero]
-    textColor = "#000000" # Empty for default color
-
-[params.cta] # Call To Action 
-    show = true
-    cta = "Contact"
-    link = "contact" # Relative URL
-
-[params.separator] # Separators between sections on the home page
-    show = false
-
-[params.fa] # Font Awesome options
-    version = "5.7.2"
-    integrity = "sha384-0pzryjIRos8mFBWMzSSZApWtPl/5++eIfzYmTgBBmXYdhvxPc+XcFEk+zJwDgWbP"
-
-[params.form] # Contact form
-    netlify = true # Use only if you are using Netlify
-    action = "https://formspree.io/a.irwin@dal.ca"
-    method = "POST"
-    inputNameName = "name"
-    inputNameLabel = "Name"
-    inputNamePlaceholder = "Your name"
-    inputEmailName = "email"
-    inputEmailLabel = "Email"
-    inputEmailPlaceholder = "Your email"
-    inputMsgName = "message"
-    inputMsgLabel = "Write something"
-    inputMsgLength = 750
-    inputSubmitValue = "Send"
-
-[params.posts]
-    showAuthor = false
-    showDate = true
-    showTags = true
-    dateFormat = "Monday, 01 January 2006"
-
-[params.contact] # Contact info
-    email = "a.irwin@dal.ca"
-    phone = "+1 506 364 5747"
-    skype = ""
-    address = "Halifax, NS Canada"
-
-[params.social] # Social networks
-    twitter = ""
-    facebook = ""
-    github = ""
-    gitlab = ""
-    codepen = ""
-    instagram = ""
-    pinterest = ""
-    youtube = ""
-    linkedin = ""
-    weibo = ""
-    mastodon = ""
-    tumblr = ""
-    flickr = ""
-    "500px" = ""
-
-[params.copy] # Copyright
-    copy = "" # Empty for default content
+# Landing-page banner (PaperMod profile mode).
+# Banner sizing lives in assets/css/extended/profile-tight.css.
+[params.profileMode]
+  enabled = true
+  title = "Marine Microbial Macroecology Lab"
+  subtitle = "An Oceanography and Mathematical Sciences lab at Dalhousie University"
+  imageUrl = "/images/Stephanopyxis_turris_banner.jpg"
+  imageTitle = "Stephanopyxis turris" # alt text
 
 [privacy]
     [privacy.googleAnalytics]
@@ -133,9 +69,8 @@ theme = "PaperMod"
     [privacy.instagram]
         disable = false
         simple = false
-    [privacy.twitter]
+    [privacy.x]
         disable = false
-        # enableDNT = true
         simple = false
     [privacy.vimeo]
         disable = false
@@ -143,17 +78,3 @@ theme = "PaperMod"
     [privacy.youtube]
         disable = false
         privacyEnhanced = true
-
-# new papermod features
-# banner page, 2026-03-03
-[params.profileMode]
-  enabled = true
-  title = "Marine Microbial Macroecology Lab"
-  subtitle = "An Oceanography and Mathematical Sciences lab at Dalhousie University"
-  imageUrl = "/images/Stephanopyxis_turris_banner.jpg"
-  # imageWidth = 2000                 # optional — PaperMod supports custom sizes
-  # imageHeight = 800                 # optional
-  imageTitle = "Stephanopyxis turris"          # alt text
-
-
-

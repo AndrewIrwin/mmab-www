@@ -3,9 +3,7 @@ Title: Dr Yue Liang
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/liang.png)
-</span>
+<img class="float-right" src="/images/people/liang.png" alt="Photo">
 
 
 I am interested in understanding physiological and biochemical responses in microalgae to environmental changes using systemic biological approaches. 

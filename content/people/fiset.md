@@ -3,9 +3,7 @@ Title: Catherine Fiset
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/cfiset.png)
-</span>
+<img class="float-right" src="/images/people/cfiset.png" alt="Photo">
 
 I am a fourth-year honours student in biology. I am interested in
 how variations in the macromolecular composition of micro- and

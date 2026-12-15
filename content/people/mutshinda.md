@@ -3,9 +3,7 @@ Title: Dr Crispin M. Mutshinda
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/mutshinda.png)
-</span>
+<img class="float-right" src="/images/people/mutshinda.png" alt="Photo">
 
 I am interested in the interplay of random drift and niche-mediated (non-neutral) processes in driving the dynamics and structure of ecological communities.
 

@@ -3,9 +3,7 @@ Title: Dr Ruby Hu
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/rhu.png)
-</span>
+<img class="float-right" src="/images/people/rhu.png" alt="Photo">
 
 As a chemist, my expertise covers a broad spectrum of capabilities
 including (1) chemistry, such as inorganic nanoparticles, organic

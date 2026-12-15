@@ -3,9 +3,7 @@ Title: Dr Chris Brown
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/brown.png)
-</span>
+<img class="float-right" src="/images/people/brown.png" alt="Photo">
 
 I am interested in biochemical processes that dramatically alter the environment, such as photosynthesis, nitrogen fixation, metal detoxification and methanogenesis.
 

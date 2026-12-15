@@ -3,9 +3,7 @@ Title: Dr Ina Benner
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/benner.png)
-</span>
+<img class="float-right" src="/images/people/benner.png" alt="Photo">
 
 I am interested in understanding how single cell organisms can evolve to changes in climate. 
 

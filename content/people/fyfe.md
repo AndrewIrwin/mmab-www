@@ -3,9 +3,7 @@ Title: Matthew Hamilton Fyfe
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/fyfe.png)
-</span>
+<img class="float-right" src="/images/people/fyfe.png" alt="Photo">
 
 I'm interested in the macromolecular content of phytoplankton, and
 am spending the summer learning the techniques for determining such

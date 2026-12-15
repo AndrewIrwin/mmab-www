@@ -3,9 +3,7 @@ Title: Aneri Garg
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/agarg.png)
-</span>
+<img class="float-right" src="/images/people/agarg.png" alt="Photo">
 
 I am interested in the cellular macromolecular composition of phytoplankton, and how various taxa change their composition during and after periods of environmental stress. 
 

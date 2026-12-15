@@ -3,9 +3,7 @@ Title: Akarsh Pai
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/apai.jpg)
-</span>
+<img class="float-right" src="/images/people/apai.jpg" alt="Photo">
 
 I am interested in how environmental stressors such as light
 variability and nitrogen limitation affect the abundance of

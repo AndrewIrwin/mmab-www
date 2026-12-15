@@ -3,9 +3,7 @@ Title: Dr Justin Liefer
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/liefer.png)
-</span>
+<img class="float-right" src="/images/people/liefer.png" alt="Photo">
 
 I am interested in the physiology and ecology of aquatic microbes, including their production of toxins or useful natural products. 
 

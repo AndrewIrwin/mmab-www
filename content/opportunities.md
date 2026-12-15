@@ -108,7 +108,7 @@ welcome.
 
 Information about the lab can be found at www.mmab.ca.
 
-For additional Information see the [CBIOMES project](http://cbiomes.org/) and 
+For additional Information see the [CBIOMES project](https://cbiomes.org/) and 
 the [Simons Foundation](https://www.simonsfoundation.org/life-sciences/microbial-oceanography/simons-collaboration-on-computational-biogeochemical-modeling-of-marine-ecosystems/)  websites.
 
 Dalhousie University is Atlantic Canada’s leading research-intensive

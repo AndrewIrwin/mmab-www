@@ -4,7 +4,7 @@
 .content a,
 .main a {
     color: #0645AD;          /* standard web link blue */
-    # text-decoration: underline;
+    /* text-decoration: underline; */
 }
 
 /* When you hover */
@@ -13,5 +13,5 @@
 .content a:hover,
 .main a:hover {
     color: #0b0080;          /* darker blue */
-    #text-decoration: underline;
+    /* text-decoration: underline; */
 }

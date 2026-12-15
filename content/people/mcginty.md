@@ -3,9 +3,7 @@ Title: Dr Niall McGinty
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/mcginty.png)
-</span>
+<img class="float-right" src="/images/people/mcginty.png" alt="Photo">
 
 I'm broadly interested in marine spatial ecology and time series
 analysis of pelagic ecosystems ranging from the micro- to the

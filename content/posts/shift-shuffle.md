@@ -10,7 +10,7 @@ Work by Andrew Barton and Charlie Stock (Princeton/GFDL) and Andrew Irwin and
 Zoe Finkel showing how North Atlantic phytoplankton communities may chnage 
 over the next century was published today in PNAS.
 
-A news story about this work appeared on the [BBC website](http://www.bbc.com/news/science-environment-35631223).
+A news story about this work appeared on the [BBC website](https://www.bbc.com/news/science-environment-35631223).
 
 
 

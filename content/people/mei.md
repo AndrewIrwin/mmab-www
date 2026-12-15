@@ -3,9 +3,7 @@ Title: Dr Zhi-Ping Mei
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/zpmei.png)
-</span>
+<img class="float-right" src="/images/people/zpmei.png" alt="Photo">
 
 I am a biological oceanographer interested in understanding how
 plankton communities in marine and aquatic ecosystems form and

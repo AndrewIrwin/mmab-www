@@ -3,9 +3,7 @@ Title: Susan Sharpe
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/ssharpe.jpg)
-</span>
+<img class="float-right" src="/images/people/ssharpe.jpg" alt="Photo">
 
 I started out in the lab doing a honours project on the metabolic
 size scaling of Ditylum brightwellii (2009 to 2011). I completed a

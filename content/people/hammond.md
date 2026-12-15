@@ -3,9 +3,7 @@ Title: Thomas Hammond
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/hammond.png)
-</span>
+<img class="float-right" src="/images/people/hammond.png" alt="Photo">
 
 I am interested in the statistical processes which are required for
 genome sequence analysis and how phytoplankton adapt when exposed

@@ -1,0 +1,26 @@
+/* Photos beside text on people pages and posts:
+   <img class="float-right" src="..." alt="..."> */
+.post-content img.float-right,
+.post-content img.float-left {
+    max-width: 40%;
+    height: auto;
+    margin-top: 0.25em;
+    margin-bottom: 1em;
+}
+
+.post-content img.float-right {
+    float: right;
+    margin-left: 1.5em;
+}
+
+.post-content img.float-left {
+    float: left;
+    margin-right: 1.5em;
+}
+
+/* Keep the page footer below floated photos */
+.post-content::after {
+    content: "";
+    display: table;
+    clear: both;
+}

@@ -2,3 +2,11 @@
 .Rhistory
 .RData
 .DS_Store
+
+# Hugo build output and caches (Netlify builds the site itself)
+docs/
+resources/_gen/
+.hugo_build.lock
+
+# Original phone photos (JPG copies are what the site uses)
+*.heic

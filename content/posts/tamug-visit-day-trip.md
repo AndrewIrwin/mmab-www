@@ -10,13 +10,9 @@ tags: [ "News", "Visitors" ]
 We always try to be good hosts for our visitors -- this time in addition to lots of hard work this incldued a trip to Hopewell Rocks and Cora's, a favourite local breakfast place.
 
 
-<span style="float:right">
-![Photo](/images/hopewell-rocks-2017.jpg)
-</span>
+<img class="float-right" src="/images/hopewell-rocks-2017.jpg" alt="Photo">
 
-<span style="float:left">
-![Photo](/images/coras-2017.jpg)
-</span>
+<img class="float-left" src="/images/coras-2017.jpg" alt="Photo">
 
 
 

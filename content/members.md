@@ -12,14 +12,14 @@ My research interests focus on the eco-physiological controls of
 phytoplankton community structure, feedbacks between phytoplankton
 community structure and climate change, and the macroevolutionary
 history of phytoplankton communities.
-([Google scholar](http://scholar.google.com/citations?user=zfV-o4gAAAAJ&hl=en),
- [ORCID](http://orcid.org/0000-0003-4212-3917), email: zfinkel at dal.ca.)
+([Google scholar](https://scholar.google.com/citations?user=zfV-o4gAAAAJ&hl=en),
+ [ORCID](https://orcid.org/0000-0003-4212-3917), email: zfinkel at dal.ca.)
 
 ## Andrew J. Irwin 
 **Mathematics & Statistics**
 
 I use mathematical and statistical models to study the marine biosphere, phytoplankton growth, and environmental influences on the distribution of phytoplankton in the ocean. 
-([Google scholar](http://scholar.google.com/citations?user=wFFLMuUAAAAJ&hl=en),
+([Google scholar](https://scholar.google.com/citations?user=wFFLMuUAAAAJ&hl=en),
  [ORCID](https://orcid.org/0000-0001-7784-2319), email: a.irwin at dal.ca.) 
 
 ## Visitors
@@ -28,8 +28,6 @@ I use mathematical and statistical models to study the marine biosphere, phytopl
 
 ## Lab manager
 * [Dr Ruby Hu](../people/hu) ([ORCID](https://orcid.org/0000-0002-7500-7237), email: Ruby.Hu at dal.ca)
-
-## Technical staff:
 
 ## Post-docs
 * Dr Benjamin Granzow ([Google scholar](https://scholar.google.com/citations?user=4LA6hPkAAAAJ), [ORCID](https://orcid.org/0000-0001-5241-4254)) 
@@ -42,9 +40,6 @@ I use mathematical and statistical models to study the marine biosphere, phytopl
 * Mohammad Al-Mamun (M.Sc. candidate, Oceanography)
 * Rose Turner (M. Sc. candidate, Statistics)
 * Ella Vivian (M. Sc. candidate, Oceanography)
-
-## Undergraduate students
-
 
 ## Past members
   * Dr Manon Laget ([Google scholar](https://scholar.google.com/citations?user=EJBI0T4AAAAJ&hl=en), [ORCID](https://orcid.org/0000-0003-1983-5334))
@@ -90,7 +85,7 @@ I use mathematical and statistical models to study the marine biosphere, phytopl
   * Seoyeon Cali Park (Statistics, Honours, now a graduate student in Statistics, University of Alberta)
   * Gracie Walker (Biology, Mathematics, UWaterloo co-op)
   * Pramir K C (Ph.D. candidate, Oceanography)
-  * Dr Zhengke Li ([ORCID](http://orcid.org/0000-0001-8735-2313), email: zkli at dal.ca)
+  * Dr Zhengke Li ([ORCID](https://orcid.org/0000-0001-8735-2313), email: zkli at dal.ca)
   * Kate McLeod (M.Sc. candidate, Oceanography)
   * Yinjie Meng (Statistics, Honours)
   * Zonglin Wu (Statistics, Honours)

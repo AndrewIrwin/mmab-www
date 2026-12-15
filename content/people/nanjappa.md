@@ -3,9 +3,7 @@ Title: Dr Deepak Nanjappa
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/dnanjappa.jpg)
-</span>
+<img class="float-right" src="/images/people/dnanjappa.jpg" alt="Photo">
 
 My research interests are in molecular biology and functional
 ecology, especially using omics-based methods to understand how

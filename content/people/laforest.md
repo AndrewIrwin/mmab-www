@@ -3,9 +3,7 @@ Title: Justin Laforest
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/jlaforest.png)
-</span>
+<img class="float-right" src="/images/people/jlaforest.png" alt="Photo">
 
 I am interested in researching the effects of global climate change
 on marine phytoplankton, to analyze the resulting climate feedbacks

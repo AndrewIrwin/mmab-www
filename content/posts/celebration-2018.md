@@ -6,9 +6,7 @@ Category: News
 tags: [ Lab ]
 ---
 
-<span style="float:right">
-![Photo](/images/labgroup-2-2018-april.jpg)
-</span>
+<img class="float-right" src="/images/labgroup-2-2018-april.jpg" alt="Photo">
 
 Here's the lab group from our spring celebration. Congratulations in particular to our honours undergradute students: Sally Faulkner, Matt Fyfe, Akarsh Pai, and Catherine Fiset.
 

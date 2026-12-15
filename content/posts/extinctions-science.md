@@ -7,9 +7,7 @@ author: AJ Irwin
 tags: [ Publications ]
 ---
 
-<span style="float:right">
-![Photo](/images/Finnegan-Science_photo_montage_web.jpg)
-</span>
+<img class="float-right" src="/images/Finnegan-Science_photo_montage_web.jpg" alt="Photo">
 
 SACKVILLE, NB — Mount Allison University geography and environment professor Dr. Zoe Finkel is part of an international group of researchers looking to fossils to help identify marine animals and areas of the ocean with a higher risk of extinction. The group’s paper has been published in the journal Science.
 

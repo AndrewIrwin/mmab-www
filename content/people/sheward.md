@@ -3,9 +3,7 @@ Title: Rosie Sheward
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/rsheward.jpg)
-</span>
+<img class="float-right" src="/images/people/rsheward.jpg" alt="Photo">
 
 My main interest is in the evolution of coccolithophores (unicellular,
 calcite-producting phytoplankton). My research combines the study

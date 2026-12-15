@@ -3,9 +3,7 @@ Title: Sally Faulkner
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/sfaulkner.png)
-</span>
+<img class="float-right" src="/images/people/sfaulkner.png" alt="Photo">
 
 I am interested in understanding how the macromolecular composition of microalgae is related to environmental and biotic conditions.
 

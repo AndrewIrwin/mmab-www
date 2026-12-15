@@ -3,9 +3,7 @@ Title: Kindy Houinato
 Date: 2019-05-18
 ---
 
-<span style="float:right">
-![Photo](/images/people/khouinato.jpg)
-</span>
+<img class="float-right" src="/images/people/khouinato.jpg" alt="Photo">
 
 I am a fourth-year student completing an Honour in Economics and a
 Major in Environmental Science. This summer, I am interested in
