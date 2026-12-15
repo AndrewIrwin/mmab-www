@@ -15,3 +15,19 @@
     color: #0b0080;          /* darker blue */
     /* text-decoration: underline; */
 }
+
+/* Dark mode: the light-mode blue is only 2:1 on the dark background.
+   #6ea8fe is 6.9:1; the hover colour is paler rather than darker. */
+[data-theme="dark"] .article-content a,
+[data-theme="dark"] .post-content a,
+[data-theme="dark"] .content a,
+[data-theme="dark"] .main a {
+    color: #6ea8fe;
+}
+
+[data-theme="dark"] .article-content a:hover,
+[data-theme="dark"] .post-content a:hover,
+[data-theme="dark"] .content a:hover,
+[data-theme="dark"] .main a:hover {
+    color: #9ec5fe;
+}
