@@ -4,6 +4,12 @@
     padding: 0 !important;
 }
 
+/* PaperMod stretches the profile block to the full screen height and
+   centres the banner in it, leaving a big gap under the menu. */
+.main .profile {
+    min-height: 0;
+}
+
 /* Remove internal spacing inside profile content wrapper */
 .profile .profile_inner {
     margin: 0 !important;
@@ -46,6 +52,22 @@
     width: var(--banner-width);
     max-width: none;
     margin-inline: calc((100% - var(--banner-width)) / 2);
+}
+
+/* Home-page text under the banner (content/_index.md) sits outside
+   PaperMod's .post-content, so it gets no paragraph or heading spacing. */
+.profile-extra p {
+    margin: 0 0 1em;
+}
+
+.profile-extra h1,
+.profile-extra h2,
+.profile-extra h3 {
+    margin: 1.5em 0 0.5em;
+}
+
+.profile-extra > :first-child {
+    margin-top: 1em;
 }
 
 /* Optional: remove bottom padding as well */
