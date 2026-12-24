@@ -36,3 +36,8 @@ the [Simons Foundation](https://www.simonsfoundation.org/),
 NASA,
 [MITACS](https://www.mitacs.ca/),
 and the Marjorie Young Bell foundation for generous support of our research programs.
+
+<figure class="lab-logo">
+  <img src="/images/mmm-lab-logo.png" alt="Marine Microbial Macroecology Lab logo: three blue letter Ms filled with green phytoplankton" width="1224" height="490">
+  <figcaption>Logo by Hanna Gingerich</figcaption>
+</figure>

@@ -1,0 +1,18 @@
+/* Lab logo at the bottom of the landing page (content/_index.md) */
+.lab-logo {
+    margin: 2em auto 1em;
+    max-width: 480px;
+    text-align: center;
+}
+
+.lab-logo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.lab-logo figcaption {
+    margin-top: 0.25em;
+    font-size: 0.85em;
+    color: var(--secondary);
+}
