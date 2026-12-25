@@ -15,7 +15,8 @@ Publication and citation data:
 
 * ZV Finkel, AJ Irwin, M Amirian, S Sharoni, MJ Follows. A macromolecular evaluation of the growth rate hypothesis in the ocean. _Proceedings B_, in press. [10.1098/rspb.2026.2080](https://doi.org/10.1098/rspb.2026.2080)
 * YY Hu, AJ Irwin, ZV Finkel. Quantification of Phytoplankton Polyphosphate by Precipitation-High-Temperature Dry Combustion. _Limnol. Ocean. Methods_, in press. [10.1002/lom3.70116](https://doi.org/10.1002/lom3.70116)
-
+* N McGinty, ZV Finkel, AJ Irwin. Contrasting roles of copepod functional traits in species environmental responses and community organisation across the North Atlantic. _J Biogeography_, in press.
+  
 # 2026
 
 * S Sharoni, K Inomura, S Dutkiewicz, O Jahn, ZV Finkel, AJ Irwin, MM Amirian, E Monier, MJ Follows. [Biochemical remodeling of phytoplankton cell composition](../pubs/sharoni-2026-ncc.pdf). _Nat. Clim. Ch._, **16**: 494-500. [10.1038/s41558-026-02598-w](https://doi.org/10.1038/s41558-026-02598-w), [Supplement](../pubs/sharoni-2026-ncc-supplement.pdf),  [News & Views](https://doi.org/10.1038/s41558-026-02590-4), [MIT News](https://news.mit.edu/2026/climate-change-may-produce-fast-food-phytoplankton-0331), [preprint](https://doi.org/10.21203/rs.3.rs-6782543/v1)
